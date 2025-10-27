@@ -1,0 +1,97 @@
+# ========================
+# snRNA sequencing pipeline
+# ========================
+
+# --- Core data ---
+data/
+!data/README.md
+*_fastq.gz
+*.loom
+*.bam
+*.bai
+*.h5ad
+*.h5
+*.mtx
+*.csv
+*.tsv
+*.gz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# --- Cell Ranger & Velocyto runs ---
+cellranger_runs/
+work/
+ref/
+!ref/README.md
+*.mri.tgz
+*.cloupe
+*.tar
+*.tar.gz
+*.loom
+*.html
+*.log
+*.json
+*.xml
+*.csv
+
+# --- Intermediate / temp / cache ---
+.tmp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.RData
+*.rds
+*.ipynb_checkpoints
+.cache/
+logs/
+*_skipped/
+_quarantine*/
+nohup.out
+
+# --- OS / IDE / editor files ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
+
+# --- Conda / virtual environments ---
+env/
+venv/
+.venv/
+mambaforge/
+*.conda
+*.yml~
+*.yaml~
+*.lock
+
+# --- Jupyter / analysis output ---
+*.ipynb
+*.nb.html
+*.nbconvert*
+*.checkpoint.ipynb
+
+# --- Miscellaneous large or local artifacts ---
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.svg
+*.pptx
+*.docx
+
+# --- Logs and run artifacts ---
+pipeline_*.log
+pipeline_*.trace
+velocyto_*.log
+merged_velocity.h5ad
